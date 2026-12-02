@@ -243,8 +243,10 @@ body.dark-mode .contact-links {
 }
 
 .contact-links a i.ai {
-    font-size: 1.15rem; 
-    text-align: center;
+    font-size: 1.3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 body.dark-mode .contact-links a i.ai {
@@ -265,7 +267,7 @@ body.dark-mode .contact-links a:hover i.ai {
 /* 右侧内容栏 */
 .content {
     flex: 1;
-    max-width: 700px;
+    max-width: 760px;
 }
 
 /* 页面切换容器 */
@@ -392,17 +394,17 @@ body.dark-mode .pub-item {
 }
 
 .pub-thumb {
-    flex: 0 0 220px;
-    max-width: 220px;
+    flex: 0 0 300px;
+    max-width: 300px;
 }
 
 .pub-thumb img {
     width: 100%;
     height: auto;
-    border-radius: 10px;
+    border-radius: 0;
     display: block;
     object-fit: cover;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    box-shadow: none;
 }
 
 body.dark-mode .pub-thumb img {
@@ -415,11 +417,17 @@ body.dark-mode .pub-thumb img {
 }
 
 .pub-title {
-    font-weight: 600;
+    font-weight: 480;
     font-size: 1.05rem;
     line-height: 1.45;
     color: #111;
     margin-bottom: 6px;
+}
+
+.pub-note {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin-bottom: 8px;
 }
 
 body.dark-mode .pub-title {
@@ -446,9 +454,13 @@ body.dark-mode .pub-venue {
     color: #9ca3af;
 }
 
+.pub-links {
+    display: flex;
+    gap: 6px;
+}
+
 .pub-links a {
     font-size: 0.9rem;
-    margin-right: 10px;
     text-decoration: none;
     color: #3b82f6;
     font-weight: 500;
