@@ -237,13 +237,11 @@ body.dark-mode .contact-links {
 }
 
 .contact-links a i {
-    width: 24px;
+    width: 20px;
+    margin-right: 8px;
+    text-align: center;
     color: #6b7280;
     font-size: 1rem;
-    text-align: center;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
 }
 
 .contact-links a i.ai {
@@ -398,8 +396,8 @@ body.dark-mode .pub-item {
 }
 
 .pub-thumb {
-    flex: 0 0 320px;
-    max-width: 320px;
+    flex: 0 0 360px;
+    max-width: 360px;
 }
 
 .pub-thumb img {
@@ -460,7 +458,7 @@ body.dark-mode .pub-venue {
 
 .pub-links {
     display: flex;
-    gap: 6px;
+    gap: 4px;
 }
 
 .pub-links a {
