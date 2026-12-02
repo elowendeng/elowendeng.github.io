@@ -361,7 +361,99 @@ body.dark-mode .workshop-dot-item::before {
 
 /* Publications 列表 */
 .pub-item {
-    margin-bottom: 1.8rem;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    padding-bottom: 1.8rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+body.dark-mode .pub-item {
+    border-bottom-color: #404040;
+}
+
+.pub-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.pub-thumb {
+    flex: 0 0 220px;
+    max-width: 220px;
+}
+
+.pub-thumb img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+body.dark-mode .pub-thumb img {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.pub-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.pub-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    color: #111;
+    margin-bottom: 6px;
+}
+
+body.dark-mode .pub-title {
+    color: #f3f4f6;
+}
+
+.pub-authors {
+    font-size: 0.92rem;
+    color: #4b5563;
+    margin-bottom: 4px;
+}
+
+body.dark-mode .pub-authors {
+    color: #9ca3af;
+}
+
+.pub-venue {
+    font-size: 0.92rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+body.dark-mode .pub-venue {
+    color: #9ca3af;
+}
+
+.pub-links a {
+    font-size: 0.9rem;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #3b82f6;
+    font-weight: 500;
+    transition: color 0.15s;
+}
+
+.pub-links a:hover {
+    color: #1e4f9e;
+    text-decoration: underline;
+}
+
+body.dark-mode .pub-links a {
+    color: #60a5fa;
+}
+
+body.dark-mode .pub-links a:hover {
+    color: #93c5fd;
 }
 
 .pub-empty {
@@ -567,5 +659,13 @@ footer {
         gap: 1rem;
         border-top: none;
         padding-top: 0;
+    }
+    .pub-item {
+        flex-direction: column;
+        gap: 14px;
+    }
+    .pub-thumb {
+        flex: none;
+        max-width: 100%;
     }
 }
