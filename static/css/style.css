@@ -230,7 +230,7 @@ body.dark-mode .contact-links {
     color: #374151;
     text-decoration: none;
     font-size: 0.95rem;
-    display: inline-flex;
+    display: flex;
     align-items: center;
     width: fit-content;
     transition: color 0.15s;
@@ -240,6 +240,10 @@ body.dark-mode .contact-links {
     width: 24px;
     color: #6b7280;
     font-size: 1rem;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .contact-links a i.ai {
@@ -376,8 +380,8 @@ body.dark-mode .workshop-dot-item::before {
 /* Publications 列表 */
 .pub-item {
     display: flex;
-    gap: 20px;
-    align-items: flex-start;
+    gap: 24px;
+    align-items: center;
     margin-bottom: 2rem;
     padding-bottom: 1.8rem;
     border-bottom: 1px solid #e5e7eb;
@@ -394,8 +398,8 @@ body.dark-mode .pub-item {
 }
 
 .pub-thumb {
-    flex: 0 0 300px;
-    max-width: 300px;
+    flex: 0 0 320px;
+    max-width: 320px;
 }
 
 .pub-thumb img {
