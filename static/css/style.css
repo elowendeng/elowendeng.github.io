@@ -396,8 +396,8 @@ body.dark-mode .pub-item {
 }
 
 .pub-thumb {
-    flex: 0 0 360px;
-    max-width: 360px;
+    flex: 0 0 300px;
+    max-width: 300px;
 }
 
 .pub-thumb img {
@@ -458,7 +458,7 @@ body.dark-mode .pub-venue {
 
 .pub-links {
     display: flex;
-    gap: 4px;
+    gap: 2px;
 }
 
 .pub-links a {
