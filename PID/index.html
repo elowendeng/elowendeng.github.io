@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ========== Primary Meta Tags ========== -->
+  <meta name="title" content="Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation">
+  <meta name="description" content="Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation">
+  <meta name="keywords" content="Personal Item Detection, ownership learning, unlabeled unconstrained videos, object detection, fuzzy user-friendly natural-language query, dataset benchmark, multiple users">
+  <meta name="author" content="Yechi Ma, Nan Deng, Wei Hua, Shu Kong">
+  <meta name="robots" content="index, follow">
+
+  <!-- ========== Open Graph / Facebook ========== -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation">
+  <meta property="og:description" content="Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation">
+  <meta property="og:url" content="https://elowendeng.github.io/PID/">
+  <meta property="og:image" content="https://elowendeng.github.io/PID/static/images/splashing_figure.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- ========== Page Title ========== -->
+  <title>Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation</title>
+
+  <!-- Favicon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/robot.ico">
+  <link rel="apple-touch-icon" href="static/images/robot.ico">
+
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+</head>
+<body>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <!-- ========== Title ========== -->
+            <h1 class="title is-1 publication-title">Observing Quietly, Assisting Precisely: Detecting Personal Items Based on Video Observation</h1>
+
+            <!-- ========== author ========== -->
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://github.com/cc50121" target="_blank">Yechi Ma</a><sup>1,*</sup>,</span>
+              <span class="author-block">
+                <a href="https://elowendeng.github.io/" target="_blank">Nan Deng</a><sup>2,*</sup>,</span>
+              <span class="author-block">
+                Wei Hua<sup>1</sup>,</span>
+              <span class="author-block">
+                <a href="https://aimerykong.github.io/" target="_blank">Shu Kong</a><sup>2,†</sup>
+              </span>
+            </div>
+
+            <!-- ========== institution ========== -->
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup>Zhejiang University</span>
+              <span class="author-block"><sup>2</sup>University of Macau</span>
+            </div>
+
+            <!-- ========== equal contribution ========== -->
+            <div class="is-size-6 publication-authors" style="margin-top: 0.5rem;">
+              <span class="author-block"><sup>*</sup>Equal contribution</span>
+              <span class="author-block"><sup>†</sup>Corresponding author</span>
+            </div>
+
+            <!-- ========== button ========== -->
+            <div class="column has-text-centered">
+              <div class="publication-links">
+
+                <!-- Paper -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2611.39315" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                  </a>
+                </span>
+
+                <!-- Code -->
+                <span class="link-block">
+                  <a href="https://github.com/cc50121" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                  </a>
+                </span>
+
+                <!-- arXiv -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2611.39315" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
+                  <span>arXiv</span>
+                  </a>
+                </span>
+
+                <!-- Dataset -->
+                <span class="link-block">
+                  <a href="#benchmark"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-database"></i></span>
+                  <span>Dataset</span>
+                  </a>
+                </span>
+
+                <!-- Challenge -->
+                <span class="link-block">
+                  <a href="https://www.codabench.org/competitions/18336/" target="_blank"
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-trophy"></i></span>
+                  <span>Challenge</span>
+                  </a>
+                </span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Teaser image ========== -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <div style="display: flex; justify-content: center; align-items: center;">
+          <img src="static/images/splashing_figure.jpg" alt="PID overview figure" style="max-width: 100%; height: auto;"/>
+        </div>
+        <h2 class="subtitle has-text-centered">
+          <b>Overview of Personal Item Detection (PID).</b>
+          <b>(A)</b> Embodied visual systems (e.g., smart glasses, indoor cameras, wearable AI, and assistive robots) continuously observe daily user activities and interactions.
+          <b>(B)</b> These observations naturally manifest as privacy-sensitive, unlabeled, unconstrained video streams recorded within private residences.
+          <b>(C)</b> To effectively assist individuals, these systems should parse such videos offline to identify users, detect all possible personal items, establish ownerships, and store this knowledge in a memory bank.
+          <b>(D)</b> During inference, the systems leverage this memory bank to help users locate personal items in cluttered environments based on <i>fuzzy, user-friendly, natural-language (FUN)</i> queries, such as "<i>where is my medicine bottle?</i>" asked by Sophie (a user among multiple ones).
+          Solutions for PID hold profound practical significance, enhancing daily living and providing assistance to users in need.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Paper abstract ========== -->
+  <section class="section hero is-light" id="abstract">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              An emerging capability for visual systems is observing users' daily lives to help locate misplaced personal items.
+              We formalize this task as <b>P</b>ersonal <b>I</b>tem <b>D</b>etection (<b>PID</b>).
+              Given unlabeled daily-life reference videos, PID algorithms detect individual users and their personal items to help users detect target items in cluttered environments based on <u><i>fuzzy, user-friendly, natural-language (FUN)</i></u> queries,
+              e.g., "where is my wallet?" asked by Sophie, who is one of multiple users.
+              To support this research, we introduce <b>V</b>ideo <b>O</b>bservation for <b>PID</b> (<b>VOPID</b>), a dataset featuring daily interaction videos alongside challenging test images of personal items in complex scenes.
+              PID presents three key challenges:
+              (1) mining object ownerships and multiple users from unconstrained video,
+              (2) memory bank design to store mined knowledge,
+              and (3) performing cross-modal matching between FUN queries and the stored knowledge.
+              To address these challenges, we propose a modular pipeline centered on a memory bank, allowing evaluation of both classic computer vision methods and modern foundation models for object detection, tracking, and matching.
+              Extensive experiments reveal critical limitations of modern AI agents, only achieving 4.0 mAP;
+              however, strategically integrating foundation models within the modular pipeline boosts the performance to 30.3 mAP.
+              The results establish strong baselines and outline future research directions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Benchmark: VOPID Dataset ========== -->
+  <section class="section hero" id="benchmark">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">VOPID Benchmark</h2>
+          
+          <div class="content has-text-justified" style="font-size: 1em; color: var(--text-primary);">
+
+            <p>
+              To support PID research, we introduce VOPID,
+              a benchmark using monitoring cameras to capture rich human-object and human-human interactions in living and working environments.
+              It comprises 41 reference videos and 519 FUN queries from 9 individuals, alongside test images.
+            </p>
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 1.5rem 0;">
+              <img src="static/images/data_collection.jpg" alt="Data collection via a tripod-mounted smartphone" style="width: 75%; max-width: 800px; height: auto;"/>
+            </div>
+            
+            <p>
+              As illustrated above, we used a tripod-mounted smartphone to record reference videos and capture test images under varying viewpoints and distances.
+              Participants contributed recordings across shared spaces and annotated their belongings with bounding boxes along with corresponding queries.
+              To further challenge the algorithms, we incorporated negative queries for items absent from the test images, evaluating a model's ability to correctly say "I don't know".
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Evaluation Protocol ========== -->
+  <section class="section hero is-light" id="protocol">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Evaluation Protocol</h2>
+
+          <div class="content has-text-justified" style="font-size: 1em; color: var(--text-primary);">
+
+            <ul>
+              <li style="margin-bottom: 0.5rem;">
+                <b>Tracks.</b>
+                We present two tracks for user registration: <i>User pre-registration (UPR)</i> and <i>User auto-registration (UAR)</i>.
+              </li>
+              <li style="margin-bottom: 0.5rem;">
+                <b>Splits.</b>
+                VOPID is split into a <i>validation set</i> (10 videos, 130 queries) and a <i>test set</i> (31 videos, 389 queries) with no shared videos.
+              </li>
+              <li style="margin-bottom: 0.5rem;">
+                <b>Metrics.</b>
+                Performance is evaluated via mean Average Precision (mAP), averaged across all test queries and IoU thresholds from 0.50 to 0.95 (step size 0.05).
+              </li>
+              <li>
+                <b>Subsets.</b>
+                The test queries are partitioned across three diagnostic dimensions:
+                <ul style="margin-top: 0.5rem;">
+                  <li><i>Instance size:</i> Small, medium, and large.</li>
+                  <li><i>Occlusion severity:</i> Unoccluded, partially occluded, and heavily occluded.</li>
+                  <li><i>Target absence:</i> Queries about instances absent from test images.</li>
+                </ul>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Method ========== -->
+  <section class="section hero" id="method">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Methodology Development</h2>
+          
+          <div class="content has-text-justified" style="font-size: 1em; color: var(--text-primary);">
+
+            <p>
+              From first principles, we decompose PID into three key challenges:
+              (1) mining user-item knowledge from reference videos,
+              (2) structuring a memory bank to store this knowledge,
+              and (3) querying the memory bank to localize target instances from a user's FUN query.
+              This formulation naturally leads to the modular pipeline below.
+            </p>
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 1.5rem 0;">
+              <img src="static/images/baseline.jpg" alt="A modular pipeline built with classic methods" style="width: 95%; max-width: 1000px; height: auto;"/>
+            </div>
+
+            <p>
+              <b>A modular pipeline with classic methods.</b>
+              Given a FUN query, the pipeline detects users and items in the reference video, associates them spatially, and retrieves matching crops via person re-ID and instance-level matching.
+            </p>
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 1.5rem 0;">
+              <img src="static/images/memory_bank.jpg" alt="Person-item knowledge mining and storage" style="width: 75%; max-width: 1000px; height: auto;"/>
+            </div>
+
+            <p style="margin-bottom: 0;">
+              <b>Knowledge Mining and Memory Bank.</b>
+              An MLLM extracts user-item knowledge from reference videos and stores it in a memory bank, implemented in two ways:
+            </p>
+            <ul style="margin-top: 0.25rem;">
+              <li><i>Structured human-readable memory (ExplicitMem)</i>: Saves JSON files.</li>
+              <li><i>KV-cache memory (ImplicitMem)</i>: Retains the MLLM's KV-cache of the video-understanding context.</li>
+            </ul>
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 1.5rem 0;">
+              <img src="static/images/inference.jpg" alt="Methods for memory-based inference" style="width: 80%; max-width: 1000px; height: auto;"/>
+            </div>
+
+            <p style="margin-bottom: 0;">
+              <b>Memory-based Inference.</b>
+              Given the memory bank, we design two MLLM-based strategies to localize target instances:
+            </p>
+            <ul style="margin-top: 0.25rem;">
+              <li><i>Direct box prediction (Box):</i> Prompts the MLLM to directly output bounding box coordinates.</li>
+              <li><i>Tagged proposal selection (Tag):</i> Uses a detector to find candidates and asks the MLLM to select from overlaid numeric tags.</li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Results ========== -->
+  <section class="section hero is-light" id="results">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Results</h2>
+          
+          <div class="content has-text-justified" style="font-size: 1em; color: var(--text-primary);">
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 2rem 0;">
+              <img src="static/images/results.jpg" alt="PID results on the VOPID test set" style="width: 100%; max-width: 1100px; height: auto;"/>
+            </div>
+
+            <p>
+              <b>Main Findings.</b>
+              We evaluate baselines and MLLM-enhanced pipelines under both UPR and UAR settings.
+              The results reveal several critical insights: Selecting from tagged proposals (Tag) boosts performance and achieves the best results.
+              Under this setting, the ImplicitMem outperforms the ExplicitMem, while the difficulty between UAR and UPR settings shows no significant difference.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Visualization ========== -->
+  <section class="section hero" id="visualization">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Visualization</h2>
+          
+          <div class="content has-text-justified" style="font-size: 1em; color: var(--text-primary);">
+
+            <div style="display: flex; justify-content: center; align-items: center; margin: 1.5rem 0;">
+              <img src="static/images/visualization.jpg" alt="Qualitative visualization of PID methods" style="width: 100%; max-width: 1100px; height: auto;"/>
+            </div>
+
+            <p>
+              <b>Qualitative Results</b> of ImplicitMem-Tag under UPR setting.
+              Each row shows a reference video and three FUN queries with user profiles.
+              Top and bottom panels display success and failure cases, respectively, where <span style="color: #27ae60;">green masks</span> denote ground-truth and <span style="color: #ff8c00;">orange boxes</span> indicate model detections.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BibTeX citation ========== -->
+  <section class="section hero is-light" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@article{ma2026observing,
+  title={Observing Quietly, Assisting Precisely: Detecting Personal Items based on Video Observation},
+  author={Ma, Yechi and Deng, Nan and Hua, Wei and Kong, Shu},
+  journal={arXiv preprint arXiv:2611.39315},
+  year={2026}
+}</code></pre>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              <br> This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
