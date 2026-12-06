@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nan Deng</title>
-    <!-- Favicon: 网页标签图标 -->
+    <!-- Favicon -->
     <link rel="shortcut icon" href="static/images/pidove.ico" type="image/x-icon">
-    <!-- 如果使用 .jpg 文件，请改为: <link rel="icon" type="image/jpg" href="static/images/pidove.jpg"> -->
+    <!-- .jpg file: <link rel="icon" type="image/jpg" href="static/images/pidove.jpg"> -->
 
     <!-- Inter font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,8 @@
     <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
-    <!-- 右上角按钮容器 (主题切换) -->
+
+    <!-- Theme Switcher -->
     <div class="top-right-buttons">
         <div class="theme-toggle" id="themeToggle">
             <i class="fas fa-sun"></i>
@@ -29,7 +30,7 @@
     </div>
 
     <div class="main">
-        <!-- ===== 左侧边栏 ===== -->
+        <!-- ===== Left sidebar ===== -->
         <aside class="sidebar">
             <div class="avatar">
                 <img src="static/images/profile_nan.JPG" alt="Nan Deng">
@@ -40,20 +41,20 @@
                 Faculty of Information Science and Computing
             </div>
 
-            <!-- 页面导航 -->
+            <!-- PagePilot -->
             <nav class="sidebar-nav">
                 <a href="#" class="nav-link active" data-page="home"><i class="fas fa-house"></i> Home</a>
                 <a href="#" class="nav-link" data-page="publication"><i class="fas fa-book-open"></i> Publication</a>
                 <a href="#" class="nav-link" data-page="contact"><i class="fas fa-address-card"></i> Contact</a>
             </nav>
 
-            <!-- 联系方式 -->
+            <!-- Contact Information -->
             <div class="contact-links" id="sidebarContactLinks">
                 <a href="#"><i class="fas fa-map-marker-alt"></i> Macau · China</a>
                 <a href="https://github.com/elowendeng" target="_blank" rel="noopener">
-                    <i class="fab fa-github"></i> GitHub
+                    <i class="fab fa-github"></i> github.com/elowendeng
                 </a>
-                <a href="https://scholar.google.com/citations?user=KCzXJasAAAAJ&hl=en" target="_blank" rel="noopener">
+                <a href="https://scholar.google.com/" target="_blank" rel="noopener">
                     <i class="ai ai-google-scholar"></i> Google Scholar
                 </a>
                 <a href="https://www.linkedin.com/in/elowen-nandeng/" target="_blank">
@@ -62,11 +63,11 @@
             </div>
         </aside>
 
-        <!-- ===== 右侧主内容区 ===== -->
+        <!-- ===== Right Main Content Area ===== -->
         <main class="content">
-            <!-- ===== Home 页面 ===== -->
+            <!-- ===== Home ===== -->
             <div id="page-home" class="page active-page">
-                <!-- 自我介绍 -->
+                <!-- Self-Introduction -->
                 <div class="intro-section">
                     <div class="intro-text">
                         I am a second-year master student from the <strong>Visual Intelligence Lab</strong>, FIC, UMacau. Supervised by <a href="https://aimerykong.github.io/" class="inline-link" target="_blank">Prof. Shu Kong</a>. My research focuses on personalized object identification and localization.
@@ -131,22 +132,24 @@
                 <footer>© Elowen · Nan Deng</footer>
             </div>
 
-            <!-- ===== Papers 页面 ===== -->
+            <!-- ===== Papers ===== -->
             <div id="page-publication" class="page">
                 <section>
                     <h2><i class="fas fa-pen-to-square"></i> Papers</h2>
 
                     <div class="pub-item">
                         <div class="pub-thumb">
-                            <img src="static/images/PID.png" alt="Paper teaser">
+                            <img src="static/images/PID_light.png" alt="Paper teaser light" class="pub-img-light">
+                            <img src="static/images/PID_dark.png" alt="Paper teaser dark" class="pub-img-dark">
                         </div>
+                        
                         <div class="pub-info">
                             <div class="pub-title">
                                 <a href="https://arxiv.org/pdf/2611.39315" class="inline-link" target="_blank">Observing Quietly, Assisting Precisely:<br>
                                 Detecting Personal Items based on Video Observation</a>
                             </div>
                             <div class="pub-authors">Yechi Ma<sup>*</sup>, Nan Deng<sup>*</sup>, Wei Hua, Shu Kong<sup>†</sup></div>
-                            <div class="pub-venue"><em>arXiv:2611.39315, 2026</em></div>
+                            <div class="pub-venue"><em>arXiv</em>, 2026</div>
                             <div class="pub-links">
                                 <a href="https://arxiv.org/abs/2611.39315" target="_blank">[preprint]</a>
                                 <a href="https://elowendeng.github.io/PID/" target="_blank">[webpage]</a>
@@ -159,12 +162,12 @@
                 <footer>© Elowen · Nan Deng</footer>
             </div>
 
-            <!-- ===== Contact 页面 ===== -->
+            <!-- ===== Contact ===== -->
             <div id="page-contact" class="page">
                 <section class="contact-section">
                     <h2><i class="fas fa-paper-plane"></i> Contact</h2>
 
-                    <!-- Email 板块 -->
+                    <!-- Email -->
                     <div class="contact-block">
                         <div class="contact-block-title">
                             <i class="fas fa-envelope"></i> Email
@@ -186,7 +189,7 @@
                         </div>
                     </div>
 
-                    <!-- Address 板块 -->
+                    <!-- Address -->
                     <div class="contact-block">
                         <div class="contact-block-title">
                             <i class="fas fa-map-pin"></i> Address - UMacau
