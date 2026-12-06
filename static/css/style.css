@@ -195,6 +195,14 @@ body.dark-mode .sidebar-nav {
     color: #111;
 }
 
+.nav-link:hover i {
+    color: #111;
+}
+
+body.dark-mode .nav-link:hover i {
+    color: #fff;
+}
+
 .nav-link.active i {
     color: #3b82f6;
 }
@@ -261,9 +269,16 @@ body.dark-mode .contact-links a:hover i.ai {
 .contact-links a:hover {
     color: #000;
 }
-
 .contact-links a:hover i {
     color: #111;
+}
+
+body.dark-mode .contact-links a:hover {
+    color: #fff;
+}
+
+body.dark-mode .contact-links a:hover i {
+    color: #fff;
 }
 
 /* Right Main Content Area */
@@ -548,6 +563,13 @@ a.inline-link:visited {
 a.inline-link:hover,
 a.inline-link:active {
     color: #1e4f9e !important;
+    text-decoration: underline !important;
+}
+
+body.dark-mode .exp-sub a:hover,
+body.dark-mode a.inline-link:hover,
+body.dark-mode a.inline-link:active {
+    color: #93c5fd !important;
     text-decoration: underline !important;
 }
 
