@@ -1,4 +1,4 @@
-/* ===== 全局样式 ===== */
+/* ===== Global Style ===== */
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +13,7 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* 暗黑模式 */
+/* Dark Style */
 body.dark-mode {
     background-color: #1a1a1a;
     color: #e5e7eb;
@@ -68,7 +68,7 @@ body.dark-mode .theme-toggle {
     color: #e5e7eb;
 }
 
-/* 右上角按钮容器 (主题切换) */
+/* Theme Switcher */
 .top-right-buttons {
     position: fixed;
     top: 20px;
@@ -106,7 +106,7 @@ body.dark-mode .theme-toggle i {
     color: #a78bfa;
 }
 
-/* 两栏布局 */
+/* Two-column layout */
 .main {
     display: flex;
     min-height: 100vh;
@@ -116,7 +116,7 @@ body.dark-mode .theme-toggle i {
     gap: 4rem;
 }
 
-/* 左侧栏 */
+/* Left */
 .sidebar {
     flex: 0 0 280px;
     position: sticky;
@@ -157,7 +157,7 @@ body.dark-mode .theme-toggle i {
     font-size: 0.95rem;
 }
 
-/* 左侧栏导航链接（页面切换） */
+/* Navigation Links (Left) */
 .sidebar-nav {
     display: flex;
     flex-direction: column;
@@ -212,7 +212,7 @@ body.dark-mode .nav-link.active i {
     color: #60a5fa;
 }
 
-/* 联系方式 */
+/* Contact Information */
 .contact-links {
     display: flex;
     flex-direction: column;
@@ -266,13 +266,13 @@ body.dark-mode .contact-links a:hover i.ai {
     color: #111;
 }
 
-/* 右侧内容栏 */
+/* Right Main Content Area */
 .content {
     flex: 1;
     max-width: 760px;
 }
 
-/* 页面切换容器 */
+/* Page Switcher */
 .page {
     display: none;
 }
@@ -281,7 +281,7 @@ body.dark-mode .contact-links a:hover i.ai {
     display: block;
 }
 
-/* 自我介绍区域 */
+/* Self-Introduction */
 .intro-section {
     background: #f2f4f8;
     padding: 1.8rem;
@@ -328,7 +328,7 @@ section h2 i {
     width: 28px;
 }
 
-/* 2. News 区域 */
+/* News */
 .news-item {
     display: flex;
     align-items: baseline;
@@ -364,7 +364,7 @@ section h2 i {
 
 .workshop-dot-item::before {
     content: "•";
-    color: #000000; /* 纯黑色 */
+    color: #000000;
     font-weight: bold;
     font-size: 1.2rem;
     line-height: 1;
@@ -375,7 +375,7 @@ body.dark-mode .workshop-dot-item::before {
     color: #ffffff;
 }
 
-/* Publications 列表 */
+/* Publications */
 .pub-item {
     display: flex;
     gap: 24px;
@@ -458,7 +458,7 @@ body.dark-mode .pub-venue {
 
 .pub-links {
     display: flex;
-    gap: 2px;
+    gap: 0px;
 }
 
 .pub-links a {
@@ -498,7 +498,7 @@ body.dark-mode .pub-empty {
     color: #9ca3af;
 }
 
-/* 经历条目 */
+/* Experience */
 .exp-item {
     margin-bottom: 2rem;
 }
@@ -533,7 +533,7 @@ body.dark-mode .pub-empty {
     font-size: 0.95rem;
 }
 
-/* 链接样式 */
+/* Link Style */
 .exp-sub a,
 a.inline-link,
 a.inline-link:link,
@@ -551,7 +551,7 @@ a.inline-link:active {
     text-decoration: underline !important;
 }
 
-/* Contact 页面样式 */
+/* Contact */
 .contact-section {
     margin-bottom: 3rem;
 }
@@ -668,7 +668,41 @@ footer {
     padding-top: 1rem;
 }
 
-/* 响应式 */
+
+.pub-thumb {
+    position: relative;
+    flex: 0 0 300px;
+    max-width: 300px;
+}
+
+
+.pub-thumb img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0;
+    box-shadow: none;
+    transition: opacity 0.3s ease;
+}
+
+/* Light image */
+.pub-img-dark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+/* Dark image */
+body.dark-mode .pub-img-light {
+    opacity: 0;
+}
+body.dark-mode .pub-img-dark {
+    opacity: 1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
 @media (max-width: 800px) {
     .main {
         flex-direction: column;
