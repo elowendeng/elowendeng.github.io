@@ -702,14 +702,12 @@ body.dark-mode .pub-img-dark {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-.pub-authors u {
-    text-decoration: none;
-    border-bottom: 1.5px solid currentColor;
-    padding-bottom: 1px;
-    display: inline-block;
-    vertical-align: baseline;
-    line-height: 1;
+.author-highlight {
     font-weight: 600;
+}
+
+body.dark-mode .author-highlight {
+    text-decoration-color: #6b7280;
 }
 
 
