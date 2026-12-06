@@ -224,7 +224,8 @@
             <p>
               As illustrated above, we used a tripod-mounted smartphone to record reference videos and capture test images under varying viewpoints and distances.
               Participants contributed recordings across shared spaces and annotated their belongings with bounding boxes along with corresponding queries.
-              To further challenge the algorithms, we incorporated negative queries for items absent from the test images, evaluating a model's ability to correctly say "I don't know".
+              <!-- To further challenge the algorithms, we incorporated negative queries for items absent from the test images, evaluating a model's ability to correctly say "I don't know". -->
+              We also include queries whose requested items are not visible in the test images, evaluating whether models correctly return an empty prediction.
             </p>
 
           </div>
@@ -246,6 +247,9 @@
               <li style="margin-bottom: 0.5rem;">
                 <b>Tracks.</b>
                 We present two tracks for user registration: <i>User pre-registration (UPR)</i> and <i>User auto-registration (UAR)</i>.
+                UPR provides registered user profile images to assist video understanding,
+                whereas UAR requires the system to distinguish users solely from the reference videos.
+                Both settings provide the requester’s profile image with each query.
               </li>
               <li style="margin-bottom: 0.5rem;">
                 <b>Splits.</b>
