@@ -1,4 +1,4 @@
-// ===== 主题切换 =====
+// ===== Theme Switcher =====
 const themeToggle = document.getElementById('themeToggle');
 const body = document.body;
 const icon = themeToggle.querySelector('i');
@@ -23,7 +23,7 @@ themeToggle.addEventListener('click', () => {
     }
 });
 
-// ===== 页面切换 =====
+// ===== Page Switcher =====
 const navLinks = document.querySelectorAll('.nav-link');
 const pages = {
     home: document.getElementById('page-home'),
