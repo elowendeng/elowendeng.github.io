@@ -389,6 +389,8 @@ pre {
   font-size: 0.9rem !important;
   overflow-x: auto;
   box-shadow: var(--shadow-sm);
+  white-space: pre-wrap;
+  word-break: break-all;
 }
 
 code {
@@ -745,6 +747,10 @@ code {
 a:focus {
   outline: 2px solid var(--primary-color);
   outline-offset: 2px;
+}
+
+body, html {
+    overflow-x: hidden;
 }
 
 
