@@ -566,6 +566,23 @@ a.inline-link:active {
     text-decoration: underline !important;
 }
 
+.contact-item a:hover {
+    color: #1e4f9e;
+    text-decoration: underline;
+}
+
+body.dark-mode .exp-sub a:hover,
+body.dark-mode a.inline-link:hover,
+body.dark-mode a.inline-link:active {
+    color: #93c5fd !important;
+    text-decoration: underline !important;
+}
+
+body.dark-mode .contact-item a:hover {
+    color: #93c5fd !important;
+    text-decoration: underline !important;
+}
+
 body.dark-mode .exp-sub a:hover,
 body.dark-mode a.inline-link:hover,
 body.dark-mode a.inline-link:active {
