@@ -323,14 +323,14 @@ body.dark-mode .contact-links a:hover i {
 }
 
 section {
-    margin-bottom: 3.5rem;
+    margin-bottom: 2.5rem;
 }
 
 section h2 {
     font-size: 1.5rem;
     font-weight: 560;
     letter-spacing: -0.01em;
-    margin-bottom: 1.8rem;
+    margin-bottom: 1.2rem;
     color: #111;
     display: flex;
     align-items: center;
@@ -348,7 +348,7 @@ section h2 i {
     display: flex;
     align-items: baseline;
     gap: 1rem;
-    padding: 0.6rem 0;
+    padding: 0.3rem 0;
 }
 
 .news-date {
@@ -395,8 +395,8 @@ body.dark-mode .workshop-dot-item::before {
     display: flex;
     gap: 24px;
     align-items: center;
-    margin-bottom: 2rem;
-    padding-bottom: 1.8rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 1.2rem;
     border-bottom: 1px solid #e5e7eb;
 }
 
@@ -516,7 +516,7 @@ body.dark-mode .pub-empty {
 
 /* Experience */
 .exp-item {
-    margin-bottom: 2rem;
+    margin-bottom: 1.6rem;
 }
 
 .exp-header {
